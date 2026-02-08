@@ -3,7 +3,7 @@ layout: page
 #
 # Content
 #
-subheadline: "Neu: Pfingst -Tanzreise Tanzen, Träumen, Tiefe spüren mit Stephan Leupold 8 Tage vom 14. bis 21. Juni 2025"
+subheadline: "Neu: Pfingst -Tanzreise Tanzen, Träumen, Tiefe spüren mit Stephan Leupold 8 Tage vom 14. bis 21. Juni 2025 - <strong>WARTELISTE</strong>"
 title: "Ligurisches Kloster Pfingsten 2025"
 teaser: "Sommerliche Sonne und Wärme spüren an der ligurischen Levante-Küste - dort, wo das Herz höher schlägt"
 categories:
