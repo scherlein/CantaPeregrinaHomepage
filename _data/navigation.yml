@@ -20,12 +20,8 @@
   url: "/angebote/"
   side: left
   dropdown:
-  - title: "Venedig 2025"
-    url: "/angebote/venedig-2025/"
-  - title: "Ischia 2025"
-    url: "/angebote/ischia-2025/"
-  - title: "Ligurisches Kloster Pfingsten 2025"
-    url: "/angebote/ligurisches-kloster-pfingsten-2025/"
+  - title: "Ligurisches Kloster Pfingsten 2026"
+    url: "/angebote/ligurisches-kloster-pfingsten-2026/"
   - title: "Ligurisches Kloster September 2025"
     url: "/angebote/ligurisches-kloster-september-2025/"
   - title: "Ligurische Riviera September 2025"
