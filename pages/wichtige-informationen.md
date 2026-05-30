@@ -76,4 +76,4 @@ ________________________________________________________________________________
 Unterschrift Kunde 1 und Kunde 2                                 (in Druckbuchstaben)
 
 ## Download
-[Hier](/assets/downloads/Wichtige_Informationen.pdf) können Sie diesselben wichtigen Informationen zu Reiserecht (Formblätter) und Versicherungen sowie Hinweise für Personen mit eingeschränkter Mobilität herunterladen.
+[Hier](/assets/downloads/Anmeldeformular_mit_wichtigen_Informationen.pdf) können Sie diesselben wichtigen Informationen zu Reiserecht (Formblätter) und Versicherungen sowie Hinweise für Personen mit eingeschränkter Mobilität herunterladen.

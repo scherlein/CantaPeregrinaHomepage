@@ -20,16 +20,18 @@
   url: "/angebote/"
   side: left
   dropdown:
+  - title: "Venedig 2026"
+    url: "/angebote/venedig-2026/"
   - title: "Ligurisches Kloster Pfingsten 2026"
     url: "/angebote/ligurisches-kloster-pfingsten-2026/"
-  - title: "Ligurisches Kloster September 2025"
-    url: "/angebote/ligurisches-kloster-september-2025/"
-  - title: "Ligurische Riviera September 2025"
-    url: "/angebote/ligurische-riviera-september-2025/"
-  - title: "Opatija 2025"
-    url: "/angebote/opatija-2025/"
-  - title: "Opatija zweiter Kurs 2025"
-    url: "/angebote/opatija-zweiter-kurs-2025/"
+  - title: "Ligurische Riviera September 2026"
+    url: "/angebote/ligurische-riviera-september-2026/"
+  - title: "Opatija 2026 erster Kurs"
+    url: "/angebote/opatija-2026-erster-kurs/"
+  - title: "Opatija 2026 zweiter Kurs"
+    url: "/angebote/opatija-2026-zweiter-kurs/"
+  - title: "Opatija 2026 dritter Kurs"
+    url: "/angebote/opatija-2026-dritter-kurs/"
 
 - title: Impressionen
   url: "/impressionen/"
