@@ -20,6 +20,8 @@
   url: "/angebote/"
   side: left
   dropdown:
+  - title: "Gardasee Silvester 2026"
+    url: "/angebote/gardasee-silvester-2026/"
   - title: "Venedig 2026"
     url: "/angebote/venedig-2026/"
   - title: "Ligurisches Kloster Pfingsten 2026"
