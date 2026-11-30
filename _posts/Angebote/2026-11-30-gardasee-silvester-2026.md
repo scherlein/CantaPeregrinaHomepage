@@ -3,7 +3,7 @@ layout: page
 #
 # Content
 #
-subheadline: "Silvestertanzreise an den Gardasee vom 29.12.2026 bis 02.01.2027 mit Bruder Georg - <strong>NEU</strong>"
+subheadline: "Silvestertanzreise an den Gardasee vom 29.12.2026 bis 02.01.2027 mit Bruder Georg - <strong>AUSGEBUCHT</strong>"
 title: "Gardasee Silvester 2026"
 teaser: "Und jedem Anfang wohnt ein Zauber inne... - im Tanzen, im Singen verbunden mit meditativen Momenten, den Jahreswechsel einmal anders erleben"
 categories:
