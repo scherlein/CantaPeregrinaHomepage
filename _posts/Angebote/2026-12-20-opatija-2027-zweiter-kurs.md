@@ -3,10 +3,9 @@ layout: page
 #
 # Content
 #
-subheadline: "Du führst uns ins Weite - meditatives Tanzen an der kroatischen Riviera in Opatija „Atemholen für Körper, Geist und Seele“, 2. Kurs 16. bis 21. Oktober 2026 - 6 Tage genießen!"
-title: "Opatija 2026 zweiter Kurs"
-teaser: "Wie im vergangenen Jahr findet der 1. Kurs heuer wieder Mitte Oktober statt!
-Er ist seit 2012 ein Dauerbrenner! Warum? Sehen Sie selbst!"
+subheadline: "Du führst uns ins Weite - meditatives Tanzen an der kroatischen Riviera in Opatija „Atemholen für Körper, Geist und Seele“, 2. Kurs 14. bis 19. Oktober 2027 - 6 wundervolle Tage erleben!"
+title: "Opatija 2027 zweiter Kurs"
+teaser: "Im vergangenen Jahr haben wir bei unseren Kursen Mitte Oktober sommerliches Wetter genießen dürfen. Und auch 2027 können wir die Kurse im Oktober anbieten - zu interessanten Preisen! Seit 2012 sind sie ein Dauerbrenner! Warum? Sehen Sie selbst!"
 categories:
   - angebote
 category:
@@ -34,7 +33,7 @@ Vorkenntnisse sind nicht erforderlich.
 
 **So wohnen Sie:**
 Die Kvarner Bucht mit ihren vorgelagerten Inseln und unser Hotel, ein Komplex um die ehemalige Herrschaftsvilla „Neptun“ aus der K und K-Zeit, bieten die richtige Atmosphäre, um Gutes für Körper, Geist und Seele zu erfahren.
-Die [Hotelanlage „Miramar“](https://www.hotel-miramar.info/de/) empfängt uns mit einem traumhaften, gehobenen Ambiente. Sie bietet die „Wohlfühl“- Atmosphäre, nach der man sich gerade zu dieser Jahreszeit sehnt, ein **wunderschöner Garten** mit großem **geheizten Meerwasserpool, Liegewiese und Felsbadestrand**. Im Haus stehen Ihnen zwei **Saunabereiche** mit Infrarotkabine und ein zweiter **Innenpool** zur kostenlosen Verfügung. Die Anreise erfolgt individuell. Transferservice vom und zum Bahnhof von Opatija.
+Die [Hotelanlage „Miramar“](https://www.hotel-miramar.info/de/) empfängt uns mit einem traumhaften, gehobenen Ambiente. Sie bietet die „Wohlfühl“- Atmosphäre, nach der man sich gerade zu dieser Jahreszeit sehnt, ein **wunderschöner Garten** mit großem **geheizten Meerwasserpool, Liegewiese und Felsbadestrand**. Im Haus stehen Ihnen zwei **Saunabereiche** mit Infrarotkabine und ein zweiter **Innenpool** zur kostenlosen Verfügung. Die Anreise erfolgt individuell. Transferservice vom und zum Bahnhof von Opatija und Rijeka.
 
 Auch in diesem Jahr bieten wir (abhängig vom Wetter) die Möglichkeit zu einem Schiffsausflug. Unterwegs suchen wir uns dann ein schönes Plätzchen zum Tanzen. Die Bootsfahrt und Fahrten in Linienbussen sind nicht im Reisepreis enthalten.
 
@@ -46,28 +45,16 @@ Tanzanleitung durch [Stephan Leupold](/referenten/), Diplom-Theologe, Berufsschu
 
 Werfen Sie auch einen Blick auf die Bilder unserer früheren [Opatija-Reisen](/impressionen/opatija/)!
 
-**Kursgebühr** inklusive Tanzanleitung und Reiseleitung, 5 x Übernachtung im Doppelzimmer mit Du/Bad, WC und Balkon, grandioses Frühstück und Fünf-Gänge-Menü am Abend im 4-Sterne-Wellness-Hotel am Meer, incl. Reisepreis-Sicherungsschein p. P. zum Preis von 965,00 Euro im DZ mit Balkon ohne Meerblick p. P/ mit Meerblick 1.065,00 Euro, kleines Einzelzimmer ohne Balkon und ohne Meerblick zum Preis von 965,00 Euro (auf Anfrage, sehr begrenzt), DZ in Alleinbelegung mit Balkon ohne Meerblick 1.115,00 Euro/ mit Meerblick 1.215,00 Euro.
+**Kursgebühr** inklusive Tanzanleitung und Reiseleitung, 5 x Übernachtung im Doppelzimmer mit Du/Bad, WC und Balkon, grandioses Frühstück und Schlemmerbüffet am Abend im 4-Sterne-Wellness-Hotel am Meer, incl. Reisepreis-Sicherungsschein p. P. zum Preis von 940,00 Euro im DZ mit Balkon ohne Meerblick p. P/ mit Meerblick 990,00 Euro, kleines Einzelzimmer ohne Balkon und ohne Meerblick zum Preis von 990,00 Euro (auf Anfrage, sehr begrenzt), DZ in Alleinbelegung mit Balkon ohne Meerblick 1.090,00 Euro/ mit Meerblick 1.190,00 Euro.
 
 Zur Anreise sind Nachtzug oder der Linienbus von München aus zu empfehlen. Die Anreise ist nicht im Reisepreis enthalten. Bei der Anmeldung ist eine Anzahlung von 200,00 Euro zu überweisen.
 Es wird der Abschluß einer Reiserücktrittsversicherung empfohlen!
 
 Reiseleitung: Rosalie Scherlein
 
-Zum Programm:
+Das Programm ist ähnlich zum Ablauf des [1. Kurses](/angebote/opatija-2027-erster-kurs/) geplant.
 
-Beginn Freitag, 16. Oktober: Bahn- und Busfahrer werden mit dem Hotelshuttle vom Bahnhof abgeholt und können das Frühstücksbuffet bis 11.00 Uhr auf der Meeresterrasse genießen, 16.00-18.00 Uhr erste Kurseinheit, 19.00 Uhr Abendessen, anschließend meditativer Tanz mit Tagesausklang
-
-Samstag, 17. Oktober: Morgenimpuls mit Qi Gong (täglich), Vormittags Kurseinheit, nachmittags fakultativ je nach Wetter Bootsausflug oder Wanderung zu einer alten Dorfkirche, am Abend Tanz mit Tagesausklang
-
-Sonntag, 18. und Montag 19. Oktober: Vormittags Kurseinheit Tanzen bzw. einmal Führung auf den Spuren der K. u. K.- Monarchie im alten Abbazia, nachmittags Ausflug zu einem mittelalterlichen Dorf über dem Meer, abends Tanz mit Tagesausklang
-
-Dienstag, 20. Oktober: Vormittags Kurseinheit, nachmittags zur freien Verfügung, nach dem Abendessen „Meditativer Tanzabend“
-
-Mittwoch, 21. Oktober: Vormittags Tanzeinheit mit Abschluss des Kurses und Abreise. Wer am Abend mit dem Nachtzug oder Flixbus zurück fährt, ist noch zum Abendessen eingeladen.
-
-Änderungen vorbehalten.
-
-[Hier gibt es den Flyer zum Download.](/assets/downloads/Opatija_2026_zweiter_Kurs.pdf)
+[Hier gibt es den Flyer zum Download.](/assets/downloads/Opatija_2027.pdf)
 
 [Hier gelangen Sie zum Anmeldeformular.](/anmeldung/)
 
